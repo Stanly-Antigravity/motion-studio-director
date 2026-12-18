@@ -1,4 +1,4 @@
-# Motion Studio Director 🎬✨
+﻿# Motion Studio Director 🎬✨
 
 An end-to-end AI Agent Skill for directing and producing **3D, Claymation, Stop-Motion, and 2D/Kinetic Motion Graphics** videos with **Persian (RTL) & English typography**, cross-platform **Blender Cycles** rendering, **ImageGen prompt workflows**, and **FFmpeg/FFprobe** quality assurance.
 
@@ -31,15 +31,15 @@ An end-to-end AI Agent Skill for directing and producing **3D, Claymation, Stop-
 **Global installation** (available in all projects):
 ```bash
 # macOS / Linux
-git clone https://github.com/<YOUR_USERNAME>/motion-studio-director.git ~/.agents/skills/motion-studio-director
+git clone https://github.com/Stanly-Antigravity/motion-studio-director.git ~/.agents/skills/motion-studio-director
 
 # Windows (PowerShell)
-git clone https://github.com/<YOUR_USERNAME>/motion-studio-director.git "$env:USERPROFILE\.agents\skills\motion-studio-director"
+git clone https://github.com/Stanly-Antigravity/motion-studio-director.git "$env:USERPROFILE\.agents\skills\motion-studio-director"
 ```
 
 **Workspace-only installation** (inside a specific project):
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/motion-studio-director.git .agents/skills/motion-studio-director
+git clone https://github.com/Stanly-Antigravity/motion-studio-director.git .agents/skills/motion-studio-director
 ```
 
 ---
@@ -50,7 +50,7 @@ git clone https://github.com/<YOUR_USERNAME>/motion-studio-director.git .agents/
 
 ### نصب سریع (ویندوز - PowerShell):
 ```powershell
-git clone https://github.com/<YOUR_USERNAME>/motion-studio-director.git "$env:USERPROFILE\.agents\skills\motion-studio-director"
+git clone https://github.com/Stanly-Antigravity/motion-studio-director.git "$env:USERPROFILE\.agents\skills\motion-studio-director"
 ```
 
 ---
