@@ -8,7 +8,8 @@ An end-to-end AI Agent Skill for directing and producing **3D, Claymation, Stop-
 
 - **Interactive Intake (Step 0)**:
   - **10+ Motion Graphics Styles** with real-world examples (Claymation, Stylized 3D PBR, Kinetic Typography, 2.5D Paper Cutout, Flat Vector, Editorial Collage, Liquid/Glass 3D, Isometric Technical, Cel-Shaded/Anime, Retro CRT).
-  - **Flexible Duration & FPS**: 15s, 30s, 60s, 90s+, or custom seconds at 12fps (on-twos), 24fps, 30fps, or 60fps.
+  - **Flexible Duration, FPS & Quality Presets**: 15s, 30s, 60s, 90s+, or custom seconds at 12/24/30/60fps; `Draft`, `High` (1080p, 128 samples, CRF 18), or `Studio` (1080p–4K, 256 samples, CRF 16).
+  - **Mandatory 3-Layer Sound Design**: Ambient room tone + ducked background music + frame-synced SFX (`-14 LUFS` mastered — never silent).
   - **Cross-Platform GPU Auto-Detection**: Works on Windows (`OPTIX`/`CUDA`/`HIP`), macOS (`METAL`), Linux, or `CPU` fallback.
 - **Global Art Direction Systems**:
   - Synthesizes **Disney's 12 Principles**, **Aardman/Laika Tactile Craft**, **Swiss/Bauhaus Grids**, **Japanese *Ma* (間)**, **Saul Bass "One Camera" Continuity**, and **Persian RTL HarfBuzz Shaping**.
@@ -88,7 +89,7 @@ git clone https://github.com/Stanly-Antigravity/motion-studio-director.git .agen
 4. **مدل‌سازی سه‌بعدی و ریگ کاراکتر** (`Blender` / اسکریپت‌های `Python bpy`)
 5. **فیزیک و انیمیشن استاپ‌موشن** (`Stop Motion Animator`، `NumPy`/`SciPy` و رندر اختصاصی C++ در صورت نیاز)
 6. **رندر سازگار با سیستم شما** (`Blender Cycles` با تشخیص خودکار `OPTIX`/`CUDA` در ویندوز و لینوکس، `HIP` برای AMD، `METAL` در مک، یا `CPU`)
-7. **تایپوگرافی فارسی، صداگذاری و کامپوزیت** (`HarfBuzz` + `FreeType` + `Pillow` + `HyperFrames` اختیاری)
+7. **تایپوگرافی فارسی، صداگذاری سه‌لایه (اجباری) و کامپوزیت** (اتمسفر پس‌زمینه + موزیک با Ducking زیر گویندگی + افکت‌های صوتی هماهنگ با حرکت و مسترینگ `-14 LUFS` + تایپوگرافی `HarfBuzz`)
 8. **خروجی نهایی و کنترل کیفیت** (`FFmpeg` برای انکود MP4 سازگار با موبایل و شبکه‌های اجتماعی + بررسی فنی با `FFprobe`)
 
 ### 💻 نحوه نصب و استفاده
@@ -117,7 +118,8 @@ motion-studio-director/
 └── references/
     ├── styles-catalog.md             # 10 motion graphics styles with examples
     ├── art-direction-systems.md      # 6 global art & animation direction systems
-    └── pipeline-and-tooling.md       # Cycles GPU script, ImageGen prompts, FFmpeg QA
+    ├── pipeline-and-tooling.md       # Cycles GPU script, ImageGen prompts, FFmpeg QA
+    └── audio-and-quality.md          # Draft/High/Studio presets & mandatory 3-layer sound design
 ```
 
 ## 📄 License
